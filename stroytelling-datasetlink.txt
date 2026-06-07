@@ -1,0 +1,19 @@
+           project-2:-Story Telling Instructions and Dataset link
+
+
+
+instruction
+
+1.Open Google Colab → New Notebook
+2.enter the code step by  step and execute
+3.import the libraries and dataset
+4.check and clean the dataset 
+5. vizualizations ,Insights and conclusion run all cells
+6. create a new respiratory and upload the file and create a readme
+
+
+
+Dataset Name:-Palmer Penguins
+
+Data link:-
+https://raw.githubusercontent.com/mwaskom/seaborn-data/master/penguins.csv
